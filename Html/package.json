@@ -1,0 +1,20 @@
+{
+  "name": "pagina-solit",
+  "version": "1.0.0",
+  "description": "SolIT Games - Gaming website with 2.5D game taller de informática",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML site - no build required'"
+  },
+  "keywords": [
+    "gaming",
+    "html",
+    "static"
+  ],
+  "author": "SolIT Games",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
