@@ -1,0 +1,157 @@
+/* ====================== VARIABLES ====================== */
+:root {
+    --bg-dark: #4a000b;
+    --bg-red: #820013;
+    --accent-red: #9a1a09;
+    --orange: #e67601;
+    --gold: #ffc604;
+    --white: #ffffff;
+}
+
+/* ====================== RESETEO GENERAL ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ====================== ESTILOS BASE (MÓVIL) ====================== */
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    background-color: var(--bg-dark);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+/* Navegación */
+.navbar {
+    width: 100%;
+    padding: 2vh;
+}
+
+.nav-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: small;
+}
+
+ 
+
+
+
+.formulario-contact h1{
+    color: var(--gold);
+    padding: 2vh;
+    text-align: center;
+}
+
+.formulario-contact p {
+    font-size: large;
+    padding: 2vh;
+    margin-left: 2vh;
+}
+
+
+.formulario-contact button {
+    color: #ffffff;
+    background-color: #e67601;
+    border-radius: 2vh;
+    border: none;
+    margin-left:  6vh;
+    padding-left: 8vh;
+    padding-right: 8vh;
+    margin-bottom:6vh;
+
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    background-color: var(--accent-red);
+    margin:5vh;
+    border-radius: 2vh;
+}
+
+.formulario-contact p input{
+    display: flex;
+    flex-direction: row;
+}
+
+.formulario-contact p span{
+    color: yellow;
+}
+
+.formulario-contact p input{
+    padding: 1vh 10vh 2vh 1vh;
+    border-radius:1vh;
+    border:none;
+    display: flex;
+    justify-content: center;
+}
+
+.formulario-contact .mensaje   textarea{
+    display: flex;
+    border-radius: 2vh;
+    border:none;
+    padding: 1vh  13vh 20vh 1vh;
+
+}
+
+@media screen and (min-width: 800px) {
+
+.form {
+    width: 60%; 
+    display:flex;
+    justify-self: center;
+
+}
+
+.formulario-contact p {
+    display:flex;
+    justify-content: space-between;
+}
+
+.formulario-contact p label {
+    justify-content: left;
+    /* margin-left: 6vh; */
+
+}
+
+
+.formulario-contact p input {
+    padding-right:35vh;
+    display: flex;
+    justify-self: right;
+    margin-right:6vh;
+    /* background-color:transparent; */
+
+}
+
+.formulario-contact .mensaje p  {    
+    display: flex;
+    justify-items: center;
+
+}
+
+.formulario-contact .mensaje textarea {
+    margin-right:6vh; 
+    padding: 1vh 30vh 5vh 2vh;
+}
+
+.formulario-contact .aviso {
+    display: flex;
+    justify-content: left;
+}
+
+.formulario-contact button {
+    display: flex;
+    justify-self: center;
+    margin-bottom:2vh; 
+}
+
+}

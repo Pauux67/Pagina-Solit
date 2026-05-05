@@ -1,0 +1,267 @@
+/* ====================== VARIABLES ====================== */
+:root {
+    --bg-dark: #4a000b;
+    --bg-red: #820013;
+    --accent-red: #9a1a09;
+    --orange: #e67601;
+    --gold: #ffc604;
+    --white: #ffffff;
+}
+
+/* ====================== RESETEO GENERAL ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ====================== ESTILOS BASE (MÓVIL) ====================== */
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    background-color: var(--bg-dark);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+/* Navegación */
+.navbar {
+    width: 100%;
+    padding: 2vh;
+}
+
+.nav-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: small;
+}
+
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-links {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    margin-right: 2vh;
+}
+
+/* Logo */
+.logo {
+    font-size: xx-large;
+    font-weight: 900;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+/* Banner Principal */
+.joc {
+    background-color: #692a2a;
+    min-height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url(./video/0416.gif);
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+.joc-content {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.contentBanner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 3vh;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    width: 70%;
+}
+
+.contentBanner p {
+    line-height: 1.4;
+}
+
+.hero-btns {
+    margin-top: 10px;
+}
+
+/* Sección de bienvenida */
+.desc h2 {
+    color: var(--gold);
+    padding: 2vh;
+    text-align: center;
+}
+
+.descrip-container {
+    margin: 5vh;
+    background-color: #4a000b;
+    border-radius: 8px;
+}
+
+.descrip-container p {
+    margin-bottom: 15px;
+}
+
+/* Imagen del juego */
+.img-character {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.img-character img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 2vh;
+
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--orange);
+    color: var(--white);
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-text {
+    color: var(--white);
+    text-decoration: none;
+    font-size: small;
+}
+
+/* Footer */
+.footer {
+    background-color: #2e0007;
+    padding: 40px 5%;
+    border-top: 5px solid var(--bg-red);
+    margin-top: auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.footer-info .logo {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.footer-links h4 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    display: block;
+    color: #bbb;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+    font-size: 0.8rem;
+}
+
+/* ====================== MEDIA QUERIES ====================== */
+
+@media screen and (min-width: 468px) {
+    .nav-container {
+        font-size: 0.9rem;
+    }
+
+    .nav-links {
+        width: auto;
+        margin-top: 0;
+    }
+
+    .desc {
+        padding-top: 5vh;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .img-character {
+        padding-bottom: 5vh;
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+    }
+
+    .navbar,
+    .joc,
+    .footer {
+        grid-column: 1 / -1;
+    }
+
+    .container {
+        display: flex;
+    }
+
+    .descrip-container {
+        justify-self: center;
+        width: 50%;
+    }
+
+    .desc {
+        padding-left: 10vh;
+        margin-top: 5vh;
+        font-size: x-large;
+    }
+
+    .img-character {
+        margin: 2vh;
+    }
+
+    .joc {
+        min-height: 60vh;
+    }
+
+    .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .btn-text {
+        font-size: 0.8rem;
+    }
+}
