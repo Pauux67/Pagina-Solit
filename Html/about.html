@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="indexx.css">
+    <title>Sobre Nosotros | SolIT Games</title>
+    <script src="./js/indexscript.js"></script>
+</head>
+<body class="main-grid">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="./index.html" class="logo">SOLIT<span>GAMES</span></a>
+            
+            <div class="nav-auth">
+                <a href="inici.html" class="btn-text" i18n data-es="Iniciar sesión" data-ca="Iniciar sessió" data-en="Sign in">Iniciar sesión</a>
+                <a href="registre.html" class="btn-primary" i18n data-es="Registrarse" data-ca="Registrar-se" data-en="Sign up">Registrarse</a>
+                
+                <div class="lang-selector">
+                    <select id="langSelect" aria-label="Idioma">
+                        <option value="es">ES</option>
+                        <option value="ca">CA</option>
+                        <option value="en">EN</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="nav-links">
+                <a href="./index.html" i18n data-es="Inicio" data-ca="Inici" data-en="Home">Inicio</a>
+                <a href="./Infojoc.html" i18n data-es="Juego" data-ca="Joc" data-en="Game">Juego</a>
+                <a href="./about.html" i18n data-es="Sobre nosotros" data-ca="Sobre nosaltres" data-en="About us">Sobre nosotros</a>
+                <a href="./contact.html" i18n data-es="Contacto" data-ca="Contacte" data-en="Contact">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="about-container">
+
+        <div class="about-header">
+            <h1 i18n data-es="Sobre Nosotros" data-ca="Sobre Nosaltres" data-en="About Us">Sobre Nosotros</h1>
+            <p i18n data-es="Conoce al equipo detrás de SolIT Games y nuestra pasión por los videojuegos y la informática" 
+               data-ca="Coneix l'equip darrere de SolIT Games i la nostra passió pels videojocs i la informàtica" 
+               data-en="Meet the team behind SolIT Games and our passion for video games and IT">Conoce al equipo detrás de SolIT Games y nuestra pasión por los videojuegos y la informática</p>
+        </div>
+
+        <div class="story">
+            <h2 style="text-align: center; color: var(--gold); margin-bottom: 25px;" i18n data-es="Nuestra Historia" data-ca="La nostra Història" data-en="Our Story">Nuestra Historia</h2>
+            <p i18n 
+               data-es="Somos un pequeño equipo de estudiantes de SMX (Sistemas Microinformáticos y Redes) con una gran pasión por la informática y el desarrollo de videojuegos. Desde nuestro primer año, la idea de crear un juego ambientado en un taller de reparación de ordenadores nos ilusionó."
+               data-ca="Som un petit equip d'estudiants de SMX (Sistemes Microinformàtics i Xarxes) amb una gran passió per la informàtica i el desenvolupament de videojocs. Des del nostre primer any, la idea de crear un joc ambientat en un taller de reparació d'ordinadors ens va il·luminar."
+               data-en="We are a small team of IT students with a great passion for computer science and game development. Since our first year, we've been thrilled by the idea of creating a game set in a computer repair workshop.">
+                Somos un pequeño equipo de estudiantes de SMX (Sistemas Microinformáticos y Redes) con una gran pasión por la informática y el desarrollo de videojuegos. 
+                Desde nuestro primer año, la idea de crear un juego ambientado en un taller de reparación de ordenadores nos ilusionó.
+            </p>
+            <p i18n 
+               data-es="Después de muchos brainstorming, bocetos y prototipos, decidimos apostar por un estilo visual 2.5D, inspirado en juegos como Paper Mario. Así nació Taller de Informática, nuestro proyecto final de ciclo."
+               data-ca="Després de molts brainstormings, esbossos i prototips, vam decidir apostar per un estil visual 2.5D, inspirat en jocs com Paper Mario. Així va néixer Taller d'Informàtica, el nostre projecte final de cicle."
+               data-en="After a lot of brainstorming, sketching, and prototyping, we decided to go for a 2.5D visual style, inspired by games like Paper Mario. That's how IT Workshop, our final project, was born.">
+                Después de muchos brainstorming, bocetos y prototipos, decidimos apostar por un estilo visual <strong>2.5D</strong>, inspirado en juegos como Paper Mario. 
+                Así nació <strong>Taller de Informática</strong>, nuestro proyecto final de ciclo.
+            </p>
+            <p i18n 
+               data-es="Reutilizamos el nombre de nuestra anterior empresa ficticia SolIT y la convertimos en SolIT Games, nuestra pequeña productora de videojuegos."
+               data-ca="Vam reutilitzar el nom de la nostra anterior empresa fictícia SolIT i la vam convertir en SolIT Games, la nostra petita productora de videojocs."
+               data-en="We reused the name of our former fictional company SolIT and turned it into SolIT Games, our small video game studio.">
+                Reutilizamos el nombre de nuestra anterior empresa ficticia <strong>SolIT</strong> y la convertimos en <strong>SolIT Games</strong>, 
+                nuestra pequeña productora de videojuegos.
+            </p>
+        </div>
+
+        <h2 class="section-title" i18n data-es="Nuestro Equipo" data-ca="El nostre Equip" data-en="Our Team">Nuestro Equipo</h2>
+
+        <div class="team-grid">
+            
+            <div class="team-card">
+                <div class="team-info">
+                    <h3>Marc Silva</h3>
+                    <p class="role" i18n data-es="Programación y Diseño de Niveles" data-ca="Programació i Disseny de Nivells" data-en="Programming & Level Design">Programación y Diseño de Niveles</p>
+                    <p i18n data-es="Apasionado de la programación y los videojuegos. Se encargó de la lógica de los minijuegos y el proyecto de sistema de reparaciones."
+                       data-ca="Apassionat de la programació i els videojocs. Es va encarregar de la lògica dels minijocs i del projecte del sistema de reparacions."
+                       data-en="Passionate about programming and gaming. He was in charge of the minigames logic and the repair system mechanics.">Apasionado de la programación y los videojuegos. Se encargó de la lógica de los minijuegos y el proyecto de sistema de reparaciones.</p>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-info">
+                    <h3>Noeliz Pernia</h3>
+                    <p class="role" i18n data-es="Diseño páginas y Arte 2.5D" data-ca="Disseny de pàgines i Art 2.5D" data-en="Web Design & 2.5D Art">Diseño paginas y Arte 2.5D</p>
+                    <p i18n data-es="Encargada del estilo visual, personajes y la ambientación del taller. Gran amante del arte pixel y los juegos con encanto."
+                       data-ca="Encarregada de l'estil visual, personatges i l'ambientació del taller. Gran amant de l'art píxel i els jocs amb encant."
+                       data-en="In charge of the visual style, characters, and workshop setting. Big lover of pixel art and charming games.">Encargada del estilo visual, personajes y la ambientación del taller. Gran amante del arte pixel y los juegos con encanto.</p>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-info">
+                    <h3>Pau Martínez</h3>
+                    <p class="role" i18n data-es="Gestión y Documentación" data-ca="Gestió i Documentació" data-en="Management & Documentation">Gestión y Documentación</p>
+                    <p i18n data-es="Se encargó de la planificación del proyecto, documentación y parte de la interfaz de usuario y redes."
+                       data-ca="Es va encarregar de la planificació del projecte, documentació i part de la interfície d'usuari i xarxes."
+                       data-en="Responsible for project planning, documentation, and parts of the user interface and social media.">Se encargó de la planificación del proyecto, documentation y parte de la interfaz de usuario y redes.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <div class="logo">SOLIT<span>GAMES</span></div>
+                <p i18n data-es="La mejor experiencia de gaming con soporte 24/7." data-ca="La millor experiència de gaming amb suport 24/7." data-en="The best gaming experience with 24/7 support.">La mejor experiencia de gaming con soporte 24/7.</p>
+            </div>
+            <div class="footer-links">
+                <h4 i18n data-es="Servicios" data-ca="Serveis" data-en="Services">Servicios</h4>
+                <a href="#" i18n data-es="Soporte" data-ca="Suport" data-en="Support">Soporte</a>
+                <a href="#" i18n data-es="Servidores" data-ca="Servidors" data-en="Servers">Servidores</a>
+            </div>
+            <div class="footer-links">
+                <h4 i18n data-es="Compañía" data-ca="Companyia" data-en="Company">Compañía</h4>
+                <a href="#" i18n data-es="Nosotros" data-ca="Nosaltres" data-en="About">Nosotros</a>
+                <a href="#" i18n data-es="Privacidad" data-ca="Privacitat" data-en="Privacy">Privacidad</a>
+            </div>
+            <div class="footer-links">
+                <h4 i18n data-es="Redes" data-ca="Xarxes" data-en="Social">Redes</h4>
+                <div class="social-placeholder" i18n data-es="Redes Sociales" data-ca="Xarxes Socials" data-en="Social Networks">Redes Sociales</div>
+            </div>
+        </div>
+        <div class="footer-bottom" i18n data-es="&copy; 2026 Solit Games. Todos los derechos reservados." data-ca="&copy; 2026 Solit Games. Tots els drets reservats." data-en="&copy; 2026 Solit Games. All rights reserved.">
+            &copy; 2026 Solit Games. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>

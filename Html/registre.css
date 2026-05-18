@@ -1,0 +1,163 @@
+/* ====================== VARIABLES Y RESETEO ====================== */
+:root {
+    --bg-dark: #4a000b;
+    --bg-red: #820013;
+    --accent-red: #9a1a09;
+    --orange: #e67601;
+    --orange-hover: #ff8719;
+    --gold: #ffc604;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Estructura Base */
+.main-grid {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-dark);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+/* Navegación */
+.navbar {
+    width: 100%;
+    padding: 2vh;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* ====================== SECCIÓN DEL FORMULARIO ====================== */
+.form-section {
+    flex: 1; /* Empuja el footer al fondo si hay pantallas muy altas */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Tarjeta contenedora */
+.form-card {
+    background-color: var(--accent-red);
+    width: 100%;
+    max-width: 480px; /* Ancho idóneo para lectura y estética */
+    padding: 35px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.form-card h1 {
+    color: var(--gold);
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* Formulario interno */
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--white);
+}
+
+/* Inputs estilizados modernos */
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background-color: var(--white);
+    color: #222;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Efecto Focus al hacer clic en los campos */
+.form-group input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 10px rgba(255, 198, 4, 0.4);
+}
+
+/* Texto de advertencia */
+.obligatorio {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.aviso {
+    font-size: 0.85rem;
+    color: #e0e0e0;
+    margin-top: -5px;
+}
+
+/* Botón de Enviar */
+.btn-submit {
+    background-color: var(--orange);
+    color: var(--white);
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--orange-hover);
+}
+
+.btn-submit:active {
+    transform: scale(0.98);
+}
+
+/* ====================== RESPONSIVIDAD (MEDIA QUERIES) ====================== */
+@media screen and (min-width: 768px) {
+    .form-section {
+        padding: 60px 0;
+    }
+    .form-card {
+        padding: 45px 40px;
+    }
+}

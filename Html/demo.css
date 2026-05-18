@@ -1,0 +1,36 @@
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.5fr 8fr 2fr;
+    background-color: var(--bg-dark);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+nav {
+    grid-row: 1;
+}
+
+
+.demo {
+    grid-row: 2;
+}
+
+.demo iframe {
+    border-radius: 40px;
+    margin-top: 90px;
+    display: flex;
+    justify-self: center;
+    height: 580px;
+    width: 1000px;
+    border: 2px orange;
+    /* Borde base */
+    border-radius: 10px;
+    /* box-shadow: horizontal vertical desenfoque expansión color */
+    box-shadow: 0 0 20px 60px rgba(255, 166, 0, 0.268);
+    box-sizing: border-box; 
+}
+.footer {
+    grid-row: 3;
+
+}

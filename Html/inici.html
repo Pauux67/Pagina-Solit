@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="indexx.css">
+    <link rel="stylesheet" href="inici.css">
+    <title>Formulario de contacto - Solit Games</title>
+</head>
+
+<body class="main-grid">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="./index.html" class="logo">SOLIT<span>GAMES</span></a>
+            <div class="nav-links">
+                <a href="./index.html">Inicio</a>
+                <a href="./Infojoc.html">Juego</a>
+                <a href="./about.html">Sobre nosotros</a>
+                <a href="./contact.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="form-section">
+        <div class="form-card">
+            <h1>Inicia sesión</h1>
+            
+            <form action="./formulario.php" method="post" class="login-form">
+                <div class="form-group">
+                    <label for="nombre">Usuario</label>
+                    <input type="text" name="introducir_nombre" id="nombre" required placeholder="Pepito_19">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" name="introducir_password" id="password" required placeholder="Escribe tu contraseña">
+                </div>
+
+                <button type="submit" name="enviar_formulario" id="enviar" class="btn-submit">
+                    Enviar
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <div class="logo">SOLIT<span>GAMES</span></div>
+                <p>La mejor experiencia de gaming con soporte 24/7.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Servicios</h4>
+                <a href="#">Soporte</a>
+                <a href="#">Servidores</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Compañía</h4>
+                <a href="#">Nosotros</a>
+                <a href="#">Privacidad</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Redes</h4>
+                <div class="social-placeholder">Redes Sociales</div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            &copy; 2026 Solit Games. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="indexx.css">
+    <link rel="stylesheet" href="contact.css">
+    <title i18n data-es="Formulario de contacto | SolIT Games" data-ca="Formulari de contacte | SolIT Games" data-en="Contact Form | SolIT Games">Formulario de contacto | SolIT Games</title>
+    <script src="./js/indexscript.js"></script>
+</head>
+
+<body class="main-grid">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="./index.html" class="logo">SOLIT<span>GAMES</span></a>
+
+            <div class="nav-auth">
+                <a href="inici.html" class="btn-text" i18n data-es="Iniciar sesión" data-ca="Iniciar sessió" data-en="Sign in">Iniciar sesión</a>
+                <a href="registre.html" class="btn-primary" i18n data-es="Registrarse" data-ca="Registrar-se" data-en="Sign up">Registrarse</a>
+
+                <div class="lang-selector">
+                    <select id="langSelect" aria-label="Idioma">
+                        <option value="es">ES</option>
+                        <option value="ca">CA</option>
+                        <option value="en">EN</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="nav-links">
+                <a href="./index.html" i18n data-es="Inicio" data-ca="Inici" data-en="Home">Inicio</a>
+                <a href="./Infojoc.html" i18n data-es="Juego" data-ca="Joc" data-en="Game">Juego</a>
+                <a href="./about.html" i18n data-es="Sobre nosotros" data-ca="Sobre nosaltres" data-en="About us">Sobre nosotros</a>
+                <a href="./contact.html" i18n data-es="Contacto" data-ca="Contacte" data-en="Contact">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="form">
+        <div class="formulario-contact">
+            <h1 i18n data-es="Contacta con nosotros!" data-ca="Contacta amb nosaltres!" data-en="Contact us!">Contacta con nosotros!</h1>
+            <p i18n data-es="Escríbenos y nos pondremos en contacto contigo en base a tu información de contacto" 
+               data-ca="Escriu-nos i ens posarem en contacte amb tu en base a la teva informació de contacte" 
+               data-en="Write to us and we will get in touch with you based on your contact information">Escribemos y nos pondremos en contacto contigo en base a tu información de contacto</p>
+            
+            <form action="https://formspree.io/f/xnjwrryn" method="POST">
+
+                <p>
+                    <label for="nombre" class="nombre" i18n data-es="Nombre" data-ca="Nom" data-en="Name">
+                        Nombre <span class="obligatorio">*</span>
+                    </label>
+                    <input type="text" name="introducir_nombre" id="nombre" required="required"
+                        i18n data-es="Escribe tu nombre" data-ca="Escriu el teu nom" data-en="Type your name" placeholder="Escribe tu nombre">
+                </p>
+
+                <p>
+                    <label for="email" class="colocar_email">Email <span class="obligatorio">*</span></label>
+                    <input type="email" name="introducir_email" id="email" required="required"
+                        i18n data-es="Escribe tu Email" data-ca="Escriu el teu Email" data-en="Type your Email" placeholder="Escribe tu Email">
+                </p>
+
+                <p>
+                    <label for="telefono" class="colocar_telefono" i18n data-es="Teléfono" data-ca="Telèfon" data-en="Phone">Teléfono</label>
+                    <input type="tel" name="introducir_telefono" id="telefono" 
+                        i18n data-es="Escribe tu teléfono" data-ca="Escriu el teu telèfon" data-en="Type your phone number" placeholder="Escribe tu teléfono">
+                </p>
+
+                <p>
+                    <label for="website" class="colocar_website" i18n data-es="Sitio web" data-ca="Lloc web" data-en="Website">Sitio web</label>
+                    <input type="url" name="introducir_website" id="website" 
+                        i18n data-es="Escribe la URL de tu web" data-ca="Escriu la URL del teu web" data-en="Type your website URL" placeholder="Escribe la URL de tu web">
+                </p>
+
+                <p>
+                    <label for="asunto" class="colocar_asunto" i18n data-es="Asunto" data-ca="Assumpte" data-en="Subject">
+                        Asunto <span class="obligatorio">*</span>
+                    </label>
+                    <input type="text" name="introducir_asunto" id="asunto" required="required"
+                        i18n data-es="Escribe un asunto" data-ca="Escriu un assumpte" data-en="Type a subject" placeholder="Escribe un asunto">
+                </p>
+
+                <div class="mensaje">
+                    <p>
+                        <label for="mensaje" class="colocar_mensaje" i18n data-es="Mensaje" data-ca="Missatge" data-en="Message">
+                            Mensaje <span class="obligatorio">*</span>
+                        </label>
+                        <textarea name="introducir_mensaje" class="texto_mensaje" id="mensaje" required="required"
+                            i18n data-es="Deja aquí tu comentario..." data-ca="Deixa aquí el teu comentari..." data-en="Leave your comment here..." placeholder="Deja aquí tu comentario..."></textarea>
+                    </p>
+                </div>
+
+                <p class="aviso" i18n data-es="* los campos son obligatorios." data-ca="* els camps són obligatoris." data-en="* fields are required.">
+                    <span class="obligatorio"> * </span>los campos son obligatorios.
+                </p>
+
+                <button type="submit" name="enviar_formulario" id="enviar">
+                    <p i18n data-es="Enviar" data-ca="Enviar" data-en="Submit">Enviar</p>
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <div class="logo">SOLIT<span>GAMES</span></div>
+                <p i18n data-es="La mejor experiencia de gaming con soporte 24/7." data-ca="La millor experiència de gaming amb suport 24/7." data-en="The best gaming experience with 24/7 support.">La mejor experiencia de gaming con soporte 24/7.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 i18n data-es="Servicios" data-ca="Serveis" data-en="Services">Servicios</h4>
+                <a href="#" i18n data-es="Soporte" data-ca="Suport" data-en="Support">Soporte</a>
+                <a href="#" i18n data-es="Servidores" data-ca="Servidors" data-en="Servers">Servidores</a>
+            </div>
+
+            <div class="footer-links">
+                <h4 i18n data-es="Compañía" data-ca="Companyia" data-en="Company">Compañía</h4>
+                <a href="#" i18n data-es="Nosotros" data-ca="Nosaltres" data-en="About">Nosotros</a>
+                <a href="#" i18n data-es="Privacidad" data-ca="Privacitat" data-en="Privacy">Privacidad</a>
+            </div>
+
+            <div class="footer-links">
+                <h4 i18n data-es="Redes" data-ca="Xarxes" data-en="Social">Redes</h4>
+                <div class="social-placeholder" i18n data-es="Redes Sociales" data-ca="Xarxes Socials" data-en="Social Networks">Redes Sociales</div>
+            </div>
+        </div>
+
+        <div class="footer-bottom" i18n data-es="&copy; 2026 Solit Games. Todos los derechos reservados." data-ca="&copy; 2026 Solit Games. Tots els drets reservats." data-en="&copy; 2026 Solit Games. All rights reserved.">
+            &copy; 2026 Solit Games. Todos los derechos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
